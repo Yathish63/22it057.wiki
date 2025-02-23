@@ -12,3 +12,5 @@
 
 5. git push:
 ![Screenshot 2025-02-23 144204](https://github.com/user-attachments/assets/48c007d6-251f-4f19-94c1-2651b236d33a)
+6. git push output:
+![Screenshot 2025-02-23 145935](https://github.com/user-attachments/assets/d82977f5-07ab-4dc1-a165-ba5e962e61e0)
