@@ -9,3 +9,6 @@
 
 4. Add txt file, username,email:
 ![Screenshot 2025-02-23 130349](https://github.com/user-attachments/assets/886688e2-413f-447f-bf38-083d1a3b8808)
+
+5. git push:
+![Screenshot 2025-02-23 144204](https://github.com/user-attachments/assets/48c007d6-251f-4f19-94c1-2651b236d33a)
