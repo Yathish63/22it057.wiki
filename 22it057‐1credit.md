@@ -6,3 +6,6 @@
 
 3. Initiated Git: 
 ![Screenshot 2025-02-23 123711](https://github.com/user-attachments/assets/26103ce6-8e3a-403b-9146-4e6a60ee8f56)
+
+4. Add txt file, username,email:
+![Screenshot 2025-02-23 130349](https://github.com/user-attachments/assets/886688e2-413f-447f-bf38-083d1a3b8808)
