@@ -12,3 +12,5 @@
 ![Screenshot 2025-03-01 113625](https://github.com/user-attachments/assets/69d16ab8-ecf8-486f-9466-f7b7aa21788d)
 # 7. Docker run hello-world:
 ![Screenshot 2025-03-01 113712](https://github.com/user-attachments/assets/a7c15810-9a8f-4e7f-bcdd-24b9aceccc50)
+# 8. Docker ps,-a,rm:
+![Screenshot 2025-03-01 115541](https://github.com/user-attachments/assets/431c001e-eecc-4e81-9954-746f878bce47)
