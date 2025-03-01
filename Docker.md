@@ -22,3 +22,8 @@
 # 11. Docker localhost:
 ![Screenshot 2025-03-01 123631](https://github.com/user-attachments/assets/9040719c-05f1-499f-a15c-edbbc2bdcae7)
 ![Screenshot 2025-03-01 123536](https://github.com/user-attachments/assets/67ec6d6b-c136-4320-9cf0-8e451d2c7208)
+# 12. Docker login:
+![Screenshot 2025-03-01 140340](https://github.com/user-attachments/assets/5e279a1f-cf2b-43bb-b30b-6763f7b26aed)
+![Screenshot 2025-03-01 140300](https://github.com/user-attachments/assets/b28afe55-235d-443e-b469-b6f333f1fa6f)
+# 13. Docker logout:
+![Screenshot 2025-03-01 140452](https://github.com/user-attachments/assets/ba194928-d5a8-4d87-a6c8-edc8ab8e5121)
