@@ -19,3 +19,6 @@
 # 10. Docker run docker/getting-started, -d, ps-a:
 ![Screenshot 2025-03-01 121012](https://github.com/user-attachments/assets/e267228b-55dc-429c-a40b-829dc230dc7f)
 ![Screenshot 2025-03-01 122141](https://github.com/user-attachments/assets/b78ad06c-803c-4a6b-a5c3-f3e5a54ec86d)
+# 11. Docker localhost:
+![Screenshot 2025-03-01 123631](https://github.com/user-attachments/assets/9040719c-05f1-499f-a15c-edbbc2bdcae7)
+![Screenshot 2025-03-01 123536](https://github.com/user-attachments/assets/67ec6d6b-c136-4320-9cf0-8e451d2c7208)
