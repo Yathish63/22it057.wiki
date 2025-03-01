@@ -3,10 +3,12 @@
 # 2. Docker version:
 ![Screenshot 2025-03-01 103432](https://github.com/user-attachments/assets/502dc83d-de1d-4d45-bc3e-042cf73b01ce)
 # 3. Docker pull nginx:
-![Screenshot 2025-03-01 105110](https://github.com/user-attachments/assets/473f94dc-94fb-4f17-b7e2-92dd12235950)
+![Screenshot 2025-03-01 114257](https://github.com/user-attachments/assets/0a2689a9-4c1a-4557-b182-0ac44b59d44b)
 # 4. Docker pull Hello-world:
 ![Screenshot 2025-03-01 113452](https://github.com/user-attachments/assets/e9eb07ce-6006-45a5-99d7-feca0ce8386a)
 # 5. Docker rmi nginx: 
 ![Screenshot 2025-03-01 113625](https://github.com/user-attachments/assets/69d16ab8-ecf8-486f-9466-f7b7aa21788d)
 # 6. Docker run hello-world:
 ![Screenshot 2025-03-01 113712](https://github.com/user-attachments/assets/a7c15810-9a8f-4e7f-bcdd-24b9aceccc50)
+# 7. Docker images:
+![Screenshot 2025-03-01 114447](https://github.com/user-attachments/assets/989ded41-d9c3-46a6-b110-2fe6bbf152d4)
