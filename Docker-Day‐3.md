@@ -3,7 +3,10 @@
 # 2. To create the docker images: 
 command: ### docker build -t yathish3103/22it057-docker .
 ![Annotation 2025-03-02 151401](https://github.com/user-attachments/assets/805b4ef9-ccdd-4956-bd33-94dd6ea970f0)
-# 3.To push docker image to docker hub:
+# 3.To  push docker image to docker hub:
+![Annotation 2025-03-02 155406](https://github.com/user-attachments/assets/835d401d-8383-4311-b9ad-9f14ad756cad)
+
+
 ![Annotation 2025-03-02 152909](https://github.com/user-attachments/assets/a81aea7d-cc1c-4aeb-905c-d92e0002df66)
 ![Annotation 2025-03-02 151451](https://github.com/user-attachments/assets/21fff0e4-fb8b-4392-9414-564c02dbedde)
 # 4. Created yaml file:
