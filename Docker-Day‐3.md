@@ -12,3 +12,4 @@ command: ### docker build -t yathish3103/22it057-docker .
 # 5. Viewed in docker desktop:
 ![Annotation 2025-03-02 151851](https://github.com/user-attachments/assets/15348d9e-acfa-4951-b757-abe2f705faae)
 ![Annotation 2025-03-02 153533](https://github.com/user-attachments/assets/52e2272c-087e-43a8-98d5-cd7052e6cb15)
+![Annotation 2025-03-02 153758](https://github.com/user-attachments/assets/7c7a495a-2329-4960-ab15-eb050aab3417)
