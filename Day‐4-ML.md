@@ -4,5 +4,5 @@
 ![image](https://github.com/user-attachments/assets/dd110e2a-4cf4-4736-be26-f4d9b3cec4f1)
 # 3. Hello-world.yml code:
 ![Screenshot 2025-03-08 142106](https://github.com/user-attachments/assets/e7de2019-84ab-4cf9-ad14-e7522c5b33fb)
-# 4. hello-world Action:
+# 4. hello-world.yml Action:
 ![Screenshot 2025-03-08 142121](https://github.com/user-attachments/assets/0b2ddff0-872b-4dad-ab48-1aaf6e2afe84)
