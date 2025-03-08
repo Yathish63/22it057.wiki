@@ -8,3 +8,5 @@
 ![Screenshot 2025-03-08 142121](https://github.com/user-attachments/assets/0b2ddff0-872b-4dad-ab48-1aaf6e2afe84)
 # 5. All files:
 ![image](https://github.com/user-attachments/assets/d169f090-2f8f-4300-a9d2-685e88f5a506)
+6. Docker-pipeline.yml Action:
+![image](https://github.com/user-attachments/assets/4769c126-6d1e-427e-9246-d68fb31382c3)
