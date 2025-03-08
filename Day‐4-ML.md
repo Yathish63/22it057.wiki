@@ -6,3 +6,5 @@
 ![Screenshot 2025-03-08 142106](https://github.com/user-attachments/assets/e7de2019-84ab-4cf9-ad14-e7522c5b33fb)
 # 4. hello-world.yml Action:
 ![Screenshot 2025-03-08 142121](https://github.com/user-attachments/assets/0b2ddff0-872b-4dad-ab48-1aaf6e2afe84)
+5. All files:
+![image](https://github.com/user-attachments/assets/d169f090-2f8f-4300-a9d2-685e88f5a506)
